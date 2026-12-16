@@ -3,7 +3,7 @@
 
 <h3 align="center">Aspiring Software Engineer | Problem Solver | Passionate About Technology</h3>
 
-<img align="right"  width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/9baf86f1-40cc-4c24-a977-c167d3601342" />
+<img align="right"  width="300" height="200" alt="image" src="https://github.com/user-attachments/assets/9baf86f1-40cc-4c24-a977-c167d3601342" />
 
 
 
@@ -17,6 +17,14 @@
 - 📫 How to reach me: **pr.pragya1810@gmail.com**
 
 - ⚡ Fun fact: **I believe every error message is just a new learning opportunity 😄.**
+- ## 💡 LeetCode Statistics
+
+<div align="center">
+
+<img src="https://leetcard.jacoblin.cool/pragya-rashmi?theme=dark&font=Noto%20Sans&ext=heatmap&border=0" alt="LeetCode Stats" width="60%"/>
+
+</div>
+
 
 <h3 align="left">Connect with me:</h3>
 
