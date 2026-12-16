@@ -4,7 +4,7 @@
 <h3 align="center">Aspiring Software Engineer | Problem Solver | Passionate About Technology</h3>
 
 <img align="right"  width="400" height="300" alt="image" src="https://github.com/user-attachments/assets/9baf86f1-40cc-4c24-a977-c167d3601342" />
-">
+
 
 
 
