@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=pragya183rashmi&label=Profile%20views&color=0e75b6&style=flat" alt="pragya183rashmi" />
 </p>
 
-- 🌱 I'm currently learning **Data Structures & Algorithms, C++, SQL, AI and Software Development.**
+- 🌱 I'm currently learning **Data Structures & Algorithms, SQL, AI and Software Development.**
 
 - 📫 How to reach me: **pr.pragya1810@gmail.com**
 
